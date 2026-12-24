@@ -11,7 +11,7 @@ locale                   : "en-US"
 title                    : "Jiajun Ou"
 title_separator          : "-"
 name                     : &name "Jiajun Ou"
-description              : &description "PhD Student at NTU Singapore, specializing in AI-Powered Traffic Intelligence and Computer Vision"
+description              : &description "PhD student in transportation at NTU Singapore. I study how congestion spreads and clears across road networks, and how well traffic can be forecast after an incident is reported."
 url                      : https://Kingsely-o.github.io
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "Kingsely-o/Kingsely-o.github.io"
@@ -24,7 +24,7 @@ author:
   avatar           : "profile.jpg"
   name             : "Jiajun Ou"
   pronouns         : # example: "she/her"
-  bio              : "PhD Student in Civil & Environmental Engineering at NTU Singapore. Founder of NGT Team. Research in AI-Powered Traffic Intelligence and Computer Vision."
+  bio              : "PhD student in Civil and Environmental Engineering at NTU Singapore."
   location         : "Singapore"
   employer         : "NTU"
   uri              : # URL
@@ -156,6 +156,17 @@ include:
   - _pages
   - files
 exclude:
+  - markdown_generator
+  - files/paper1.pdf
+  - files/paper2.pdf
+  - files/paper3.pdf
+  - files/slides1.pdf
+  - files/slides2.pdf
+  - files/slides3.pdf
+  - talkmap
+  - talkmap.ipynb
+  - talkmap.py
+  - CONTRIBUTING.md
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
@@ -212,16 +223,16 @@ kramdown:
 # These settings control the types of collections used by the template
 collections:
   teaching:
-    output: true
+    output: false
     permalink: /:collection/:path/
   publications:
     output: true
     permalink: /:collection/:path/
   portfolio:
-    output: true
+    output: false
     permalink: /:collection/:path/
   talks:
-    output: true
+    output: false
     permalink: /:collection/:path/
 
 
@@ -259,10 +270,10 @@ defaults:
       path: ""
       type: publications
     values:
-      layout: single
+      layout: paper
       author_profile: false
-      share: true
-      comments: true
+      share: false
+      comments: false
   # _portfolio
   - scope:
       path: ""
@@ -302,6 +313,7 @@ plugins:
   - jekyll-paginate
   - jekyll-sitemap
   - jemoji
+  - jekyll-redirect-from
 
 # Mimic GitHub Pages with --safe
 whitelist:
@@ -310,6 +322,7 @@ whitelist:
   - jekyll-paginate
   - jekyll-sitemap
   - jemoji
+  - jekyll-redirect-from
 
 
 # Archives

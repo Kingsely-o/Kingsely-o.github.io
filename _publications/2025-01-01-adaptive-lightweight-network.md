@@ -1,29 +1,15 @@
 ---
-title: "Adaptive lightweight network construction method for self-knowledge distillation"
+title: "Adaptive lightweight network construction method for Self-Knowledge Distillation"
 collection: publications
+selected: true
 category: manuscripts
 permalink: /publication/2025-01-01-adaptive-lightweight-network
-excerpt: 'This research presents an innovative adaptive lightweight network construction method for self-knowledge distillation, contributing to efficient AI model deployment and edge computing applications.'
-date: 2025-01-01
-venue: 'Neurocomputing'
-paperurl: 'https://doi.org/10.1016/j.neucom.2025.129477'
-citation: 'Lu, S., Zeng, W., Li, X., Ou Jiajun. (2025). &quot;Adaptive lightweight network construction method for self-knowledge distillation.&quot; <i>Neurocomputing</i>. 129477. JCR Q1.'
+date: 2025-01-28
+year: 2025
+authors: "Siyuan Lu, Weiliang Zeng, Xueshi Li, Jiajun Ou"
+venue: "Neurocomputing"
+where: "624, 129477"
+doi: "10.1016/j.neucom.2025.129477"
 ---
 
-This cutting-edge research develops adaptive methods for constructing lightweight neural networks through self-knowledge distillation techniques. The work addresses critical challenges in model compression and efficient deployment for resource-constrained environments.
-
-**Technical Innovations:**
-- Adaptive network construction algorithms for optimal efficiency
-- Self-knowledge distillation techniques for model compression
-- Lightweight architecture design for edge computing applications
-- Performance preservation while reducing computational complexity
-
-**Applications:**
-The research has direct applications in:
-- Edge computing and mobile AI deployment
-- Resource-efficient machine learning systems
-- Real-time inference in constrained environments
-- Educational technology and AIPC deployment
-
-**Research Impact:**
-This work contributes to the growing field of efficient AI, enabling broader deployment of machine learning capabilities across diverse computing platforms while maintaining high performance standards.
+In self-knowledge distillation a network learns from its own predictions, and how well this works depends on its architecture. The paper scores candidate architectures with low-cost measures of how distillable they are, and uses the scores to build and prune the network step by step. The approach is tested on image classification.

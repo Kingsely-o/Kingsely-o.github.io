@@ -1,0 +1,16 @@
+---
+layout: base
+---
+<article class="wrap inner paper-page">
+  <p class="back"><a href="{{ '/publications/' | relative_url }}">Publications</a></p>
+  <h1>{{ page.title }}</h1>
+  <p class="paper-authors">{{ page.authors | replace: "Jiajun Ou", "<b>Jiajun Ou</b>" }}</p>
+  <p class="paper-venue"><i>{{ page.venue }}</i>{% if page.where %}, {{ page.where }}{% endif %} ({{ page.year }})</p>
+  <div class="prose">
+{{ content }}
+  </div>
+  <p class="links">
+    {%- if page.doi %}<a href="https://doi.org/{{ page.doi }}">Read the paper</a>{% endif %}
+    {%- if page.code %}<a href="{{ page.code }}">Code on GitHub</a>{% endif %}
+  </p>
+</article>

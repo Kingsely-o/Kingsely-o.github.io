@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  {%- assign page_title = page.title | default: "" -%}
+  {%- assign desc = page.description | default: site.description | strip_html | strip_newlines -%}
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page_title != "" and page.url != "/" %}{{ page_title | strip_html }} | {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ desc | escape }}">
+  <link rel="canonical" href="{{ page.url | replace: 'index.html', '' | absolute_url }}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{% if page_title != '' and page.url != '/' %}{{ page_title | strip_html | escape }} | {% endif %}{{ site.title }}">
+  <meta property="og:description" content="{{ desc | escape }}">
+  <meta property="og:url" content="{{ page.url | replace: 'index.html', '' | absolute_url }}">
+  <meta property="og:image" content="{{ '/images/2026/share.png' | absolute_url }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="{{ '/images/2026/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="preload" href="{{ '/assets/fonts/LibreFranklin-Regular.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M' }}">
+  {%- if page.url == "/" %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Jiajun Ou",
+    "url": "{{ '/' | absolute_url }}",
+    "jobTitle": "PhD student",
+    "affiliation": {"@type": "CollegeOrUniversity", "name": "Nanyang Technological University, Singapore"},
+    "sameAs": ["https://github.com/{{ site.author.github }}", "https://www.linkedin.com/in/{{ site.author.linkedin }}"]
+  }
+  </script>
+  {%- endif %}
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-in">
+      <a class="top-name" href="{{ '/' | relative_url }}">Jiajun Ou</a>
+      <nav aria-label="Main">
+        <ul>
+          {%- for link in site.data.navigation.main %}
+          <li><a href="{{ link.url | relative_url }}"{% if page.url == link.url %} aria-current="page"{% endif %}>{{ link.title }}</a></li>
+          {%- endfor %}
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+{{ content }}
+  </main>
+  <footer class="foot">
+    <div class="wrap foot-in">
+      <p><a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></p>
+      <p>Nanyang Technological University, Singapore</p>
+      <p>Updated {{ site.time | date: "%-d %B %Y" }}</p>
+    </div>
+  </footer>
+</body>
+</html>

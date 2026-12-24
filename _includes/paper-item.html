@@ -1,0 +1,9 @@
+<li class="paper">
+  <span class="paper-year">{{ include.p.year }}</span>
+  <div>
+    <h3><a href="{{ include.p.url | relative_url }}">{{ include.p.title }}</a></h3>
+    <p class="paper-authors">{{ include.p.authors | replace: "Jiajun Ou", "<b>Jiajun Ou</b>" }}</p>
+    <p class="paper-venue"><i>{{ include.p.venue }}</i>{% if include.p.where %}, {{ include.p.where }}{% endif %}
+      {%- if include.p.doi %} <a href="https://doi.org/{{ include.p.doi }}">doi:{{ include.p.doi }}</a>{% endif %}</p>
+  </div>
+</li>

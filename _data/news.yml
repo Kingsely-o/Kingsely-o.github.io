@@ -1,0 +1,11 @@
+# Newest first. Shown on the home page.
+- when: "December 2026"
+  what: '“Urban congestion evolves along morphological pathways associated with road-network structure”, with Peilin Zhao and Feng Zhu, presented at the 8th International Symposium on Multimodal Transportation (ISMT 2026), National University of Singapore.'
+- when: "October 2026"
+  what: 'Finalist, Chua Thian Poh Pinnacle Prize, NTU Entrepreneurship Academy.'
+- when: "2025"
+  what: '<a href="/publication/2025-uav-trajectory-extraction">Trajectory extraction from drone video</a> published at IEEE CSIS-IAC 2025.'
+- when: "August 2025"
+  what: 'Started my PhD at NTU with Prof. Feng Zhu.'
+- when: "January 2025"
+  what: '<a href="/publication/2025-01-01-adaptive-lightweight-network">Self-knowledge distillation paper</a> published in Neurocomputing.'

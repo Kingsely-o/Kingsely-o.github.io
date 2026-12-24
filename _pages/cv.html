@@ -1,0 +1,43 @@
+---
+layout: inner
+title: "Curriculum vitae"
+permalink: /cv/
+description: "Curriculum vitae of Jiajun Ou, PhD student in transportation at NTU Singapore."
+redirect_from:
+  - /resume
+  - /teaching/
+---
+<p class="links"><a href="{{ site.data.links.cv_pdf | relative_url }}">Download CV (PDF)</a></p>
+<section class="block">
+  <h2>Education</h2>
+  <div class="rows">
+    <div class="row"><span class="when">2025–now</span><div><h3>PhD, Civil and Environmental Engineering</h3><p>Nanyang Technological University, Singapore. Supervised by Prof. Feng Zhu.</p></div></div>
+    <div class="row"><span class="when">2022–2025</span><div><h3>MEng, Control Science and Engineering</h3><p>Guangdong University of Technology, Guangzhou. Weighted average 88.3/100, top 2%.</p></div></div>
+    <div class="row"><span class="when">2018–2022</span><div><h3>BEng, Data Science and Big Data Technology</h3><p>Guangdong University of Technology, Guangzhou.</p></div></div>
+  </div>
+</section>
+<section class="block">
+  <h2>Research</h2>
+  <div class="rows">
+    <div class="row"><span class="when">2025–now</span><div><h3>Congestion and incident forecasting, NTU</h3><p>How road networks shape the way congestion grows and clears, and how well speeds can be forecast from the moment an incident is reported.</p></div></div>
+    <div class="row"><span class="when">2023–2025</span><div><h3>Trajectories from drone and roadside video, GDUT and NTU</h3><p>Detection and tracking of mixed traffic at intersections, tested at five sites in Singapore.</p></div></div>
+    <div class="row"><span class="when">2018–2022</span><div><h3>Machine learning for soil and environmental science, GDUT</h3><p>Models of electron transfer, metal bioaccessibility and redox activity, with Prof. Yong Yuan.</p></div></div>
+  </div>
+</section>
+<section class="block">
+  <h2>Honours</h2>
+  <div class="rows">
+    {% for h in site.data.honours %}
+    <div class="row"><span class="when">{{ h.year }}</span><div><h3>{{ h.what }}</h3>{% if h.by %}<p>{{ h.by }}</p>{% endif %}</div></div>
+    {% endfor %}
+  </div>
+</section>
+<section class="block">
+  <h2>Skills</h2>
+  <div class="rows">
+    <div class="row"><span class="when">Programming</span><div><p>Python, JavaScript, PyTorch, pandas, OpenCV</p></div></div>
+    <div class="row"><span class="when">Methods</span><div><p>Spatiotemporal forecasting, graph analysis, object detection and tracking, causal inference, language model fine-tuning</p></div></div>
+    <div class="row"><span class="when">Languages</span><div><p>Mandarin and Cantonese (native), English (fluent)</p></div></div>
+  </div>
+</section>
+<p class="note">See also <a href="{{ '/publications/' | relative_url }}">publications</a> and <a href="{{ '/portfolio/' | relative_url }}">patents and projects</a>.</p>

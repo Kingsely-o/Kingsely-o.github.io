@@ -1,272 +1,102 @@
 ---
-layout: archive
-author_profile: false
+layout: base
+title: "Jiajun Ou"
+description: "PhD student in transportation at NTU Singapore. I study how congestion spreads and clears across road networks, and how well traffic can be forecast after an incident is reported."
 ---
-
-{% include base_path %}
-
-<style>.archive > h1.page__title { display: none; }</style>
-
-<!-- Intro -->
-<section class="home-hero">
-  <a class="hero-chip" href="#recognition">Finalist &middot; <b>Chua Thian Poh Pinnacle Prize 2026</b><span class="chip-go" aria-hidden="true">&rsaquo;</span></a>
-  <h1>Jiajun Ou</h1>
-  <p class="hero-sub"><em>AI-powered traffic intelligence</em> and computer vision.</p>
-  <p class="hero-meta">PhD student, Civil &amp; Environmental Engineering &middot; Nanyang Technological University, Singapore</p>
-  <div class="hero-actions">
-    <a class="btn-pill" href="mailto:{{ site.author.email }}">Get in touch</a>
-    <a class="link-more" href="{{ base_path }}/cv/">View CV</a>
+<section class="wrap intro">
+  <div>
+    <h1>Jiajun Ou</h1>
+    <p class="intro-what">I study how congestion spreads and clears across road networks, and how well traffic can be forecast after an incident is reported.</p>
+    <p class="intro-who">PhD student, School of Civil and Environmental Engineering, Nanyang Technological University, Singapore. Supervised by Prof. Feng Zhu.</p>
+    <p class="links">
+      <a href="mailto:{{ site.author.email }}">Email</a>
+      <a href="{{ site.data.links.cv_pdf | relative_url }}">CV (PDF)</a>
+      <a href="https://github.com/{{ site.author.github }}">GitHub</a>
+      <a href="https://www.linkedin.com/in/{{ site.author.linkedin }}">LinkedIn</a>
+    </p>
   </div>
-  <div class="hero-social">
-    <a href="https://github.com/{{ site.author.github }}" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
-    <a href="https://www.linkedin.com/in/{{ site.author.linkedin }}" aria-label="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
-    <a href="mailto:{{ site.author.email }}" aria-label="Email"><i class="fas fa-envelope" aria-hidden="true"></i></a>
+  <figure>
+    <img src="{{ '/images/2026/fig-singapore.svg' | relative_url }}" width="1614" height="790" alt="Map of Singapore's main roads with slow roads in red, densest around Downtown and along the expressways">
+    <figcaption>Slow roads in Singapore at 18:30 on 23 December 2026, in red: below about 70% of each road’s own free speed. Contains information from <a href="https://datamall.lta.gov.sg/">LTA DataMall</a>, accessed 23 and 24 December 2026, under the <a href="https://data.gov.sg/open-data-licence">Singapore Open Data Licence</a>.</figcaption>
+  </figure>
+</section>
+
+<div class="wrap">
+<section class="block" id="research">
+  <h2>Research</h2>
+  <div>
+    <article class="study">
+      <figure>
+        <img src="{{ '/images/2026/fig-structure.svg' | relative_url }}" width="960" height="720" alt="Two maps at the same scale with slow roads in red: longer queues along expressways on the left, many short ones on Downtown streets on the right">
+        <figcaption>Two parts of Singapore at the same time and scale, each with about 24 km of slow road. Left, expressways north-east of Downtown. Right, Downtown.</figcaption>
+      </figure>
+      <div>
+        <h3>Road network structure and congestion</h3>
+        <p>Two places can hold the same length of queue and still jam and recover in different ways. I built a graph-based method that reconstructs congestion events from start to finish: 8,947 of them over 103 days in Singapore. It compares how they form and clear on different kinds of street network, and extends the comparison to 100 more cities.</p>
+        <p class="by">Manuscript with Peilin Zhao and Feng Zhu</p>
+        <p class="links"><a href="https://github.com/Kingsely-o/NC_CLE">Code on GitHub</a></p>
+      </div>
+    </article>
+    <article class="study">
+      <figure>
+        <div class="shot"><img src="{{ '/images/2026/fig-incident.svg' | relative_url }}" width="960" height="720" alt="Schematic of vehicle paths, distance against time. Paths flatten where a slow region grows upstream of an incident and then clears"><span class="tag" style="left:25.6%;top:28.3%">Incident</span></div>
+        <figcaption>Schematic. Each line is one vehicle, moving up the road as time runs to the right. Slow traffic, in red, spreads upstream of the incident and clears from the front.</figcaption>
+      </figure>
+      <div>
+        <h3>Freeway speeds after an incident report</h3>
+        <p>When an incident is reported, traffic behind it and ahead of it slows and recovers differently. EventWave forecasts speeds on both sides for the next two hours, using only what is known when the report arrives. I evaluate it on 87,244 held-out reports from six California counties.</p>
+        <p class="by">Manuscript with Peilin Zhao and Feng Zhu</p>
+      </div>
+    </article>
+    <article class="study">
+      <figure>
+        <img src="{{ '/images/2026/fig-drone.jpg' | relative_url }}" width="960" height="720" loading="lazy" alt="A drone hovering above a test car with a roof-mounted lidar">
+        <figcaption>Field test with a drone and a test car.</figcaption>
+      </figure>
+      <div>
+        <h3>Trajectories from drone video</h3>
+        <p>Before my PhD I built a detector and tracker that follow cars, cyclists and pedestrians through crowded intersections in aerial video, keeping their identity when they are hidden from view. On our calibrated drone footage it reaches a tracking accuracy (MOTA) of 98.63%.</p>
+        <p class="links"><a href="{{ '/publication/2025-uav-trajectory-extraction' | relative_url }}">Paper, IEEE CSIS-IAC 2025</a> <a href="https://github.com/Kingsely-o/MHA-YOLOv8-DeepSORT-Trajectory">Code on GitHub</a></p>
+      </div>
+    </article>
   </div>
 </section>
 
-<!-- Highlights -->
-<section class="band band-gray">
-  <div class="band-inner">
-    <div class="headline reveal">
-      <h2>Highlights.</h2>
-      <p>Research, ventures and recognition at a glance.</p>
-    </div>
-    <div class="bento">
-      <a class="tile tile-feature span-4 rows-2 reveal" href="#recognition">
-        <p class="tile-kicker">NTU Entrepreneurship Academy &middot; 2026</p>
-        <h3 class="tile-title"><span class="grad">Finalist,</span><br>Chua Thian Poh Pinnacle Prize</h3>
-        <p class="tile-text">Selected as a finalist of the Pinnacle Prize, run by the NTU Entrepreneurship Academy from February to October 2026.</p>
-      </a>
-      <div class="tile span-2 reveal">
-        <p class="tile-kicker">SmartFlow</p>
-        <p class="tile-num">98.5<small>%</small></p>
-        <p class="tile-label">trajectory extraction accuracy</p>
-      </div>
-      <div class="tile span-2 reveal">
-        <p class="tile-kicker">Intellectual property</p>
-        <p class="tile-num">6</p>
-        <p class="tile-label">patents, 4 as first inventor</p>
-      </div>
-      <div class="tile span-2 reveal">
-        <p class="tile-kicker">Publications</p>
-        <p class="tile-num">5+</p>
-        <p class="tile-label">SCI journal papers</p>
-      </div>
-      <div class="tile span-2 reveal">
-        <p class="tile-kicker">Funding</p>
-        <p class="tile-num">$100K+</p>
-        <p class="tile-label">secured for research</p>
-      </div>
-      <div class="tile tile-photo span-2 reveal">
-        <img src="{{ base_path }}/images/home/apicta-stage.jpg" alt="Team on stage at the APICTA Awards" loading="lazy">
-        <div class="tile-caption">
-          <p class="tile-kicker">APICTA Awards</p>
-          <h3 class="tile-title">Merit 2023 &middot; NTU Rep 2024</h3>
-        </div>
-      </div>
-    </div>
+<section class="block">
+  <h2>Selected publications</h2>
+  <div>
+    <ul class="papers">
+      {%- assign papers = site.publications | sort: "date" | reverse %}
+      {%- for p in papers %}{% if p.selected %}{% include paper-item.html p=p %}{% endif %}{% endfor %}
+    </ul>
+    <p class="more"><a href="{{ '/publications/' | relative_url }}">All publications and talks</a></p>
   </div>
 </section>
 
-<!-- Research -->
-<section class="band">
-  <div class="band-inner">
-    <div class="headline reveal">
-      <h2>Research focus.</h2>
-      <p>Computer vision and AI for safer, smarter transportation.</p>
+<section class="block">
+  <h2>News</h2>
+  <div>
+    <div class="rows">
+      {%- for n in site.data.news %}
+      <div class="row"><span class="when">{{ n.when }}</span><p>{{ n.what }}</p></div>
+      {%- endfor %}
     </div>
-    <div class="focus-grid">
-      <article class="focus-card reveal">
-        <figure><img src="{{ base_path }}/images/home/uav-field-test.jpg" alt="A drone hovering above a test vehicle during a field test" loading="lazy"></figure>
-        <div class="focus-body">
-          <h3>Traffic Intelligence</h3>
-          <ul>
-            <li>Mixed traffic flow trajectory extraction</li>
-            <li>Collision risk assessment &amp; VRU protection</li>
-            <li>Vision-language models for traffic scenes</li>
-          </ul>
-        </div>
-      </article>
-      <article class="focus-card reveal">
-        <figure><img src="{{ base_path }}/images/home/field-demo.jpg" alt="Live demonstration of the tracking system" loading="lazy"></figure>
-        <div class="focus-body">
-          <h3>Computer Vision &amp; AI</h3>
-          <ul>
-            <li>YOLOv8-MHA + DeepSORT-OBB frameworks</li>
-            <li>Real-time multi-target tracking</li>
-            <li>3D digital twin visualisation</li>
-          </ul>
-        </div>
-      </article>
-      <article class="focus-card reveal">
-        <figure><img src="{{ base_path }}/images/home/demo-day.jpg" alt="Demonstrating the system to visitors" loading="lazy"></figure>
-        <div class="focus-body">
-          <h3>Smart Transportation</h3>
-          <ul>
-            <li>LTA DataMall API integration (9 endpoints)</li>
-            <li>Edge computing &amp; model optimisation</li>
-            <li>Causal inference (DoWhy) for traffic</li>
-          </ul>
-        </div>
-      </article>
+    <div class="pair">
+      <figure><img src="{{ '/images/2026/ismt-talk.jpg' | relative_url }}" width="1600" height="1098" loading="lazy" alt="Speaker at a lectern beside the title slide of the ISMT 2026 talk"><figcaption>ISMT 2026, National University of Singapore, 18 December 2026.</figcaption></figure>
+      <figure><img src="{{ '/images/2026/pinnacle-prize.jpg' | relative_url }}" width="1200" height="623" loading="lazy" alt="Certificate naming Ou Jiajun as a finalist in the Chua Thian Poh Pinnacle Prize"><figcaption>Finalist certificate, Chua Thian Poh Pinnacle Prize, October 2026.</figcaption></figure>
     </div>
   </div>
 </section>
 
-<!-- Ventures -->
-<section class="band band-gray">
-  <div class="band-inner">
-    <div class="headline reveal">
-      <h2>Building.</h2>
-      <p>Turning research into products. <a class="link-more" href="{{ base_path }}/portfolio/">Patents &amp; projects</a></p>
+<section class="block">
+  <h2>Education</h2>
+  <div>
+    <div class="rows">
+      <div class="row"><span class="when">2025–now</span><div><h3>PhD, Civil and Environmental Engineering</h3><p>Nanyang Technological University, Singapore</p></div></div>
+      <div class="row"><span class="when">2022–2025</span><div><h3>MEng, Control Science and Engineering</h3><p>Guangdong University of Technology, top 2% of the cohort</p></div></div>
+      <div class="row"><span class="when">2018–2022</span><div><h3>BEng, Data Science and Big Data Technology</h3><p>Guangdong University of Technology</p></div></div>
     </div>
-    <div class="venture-grid">
-      <article class="venture reveal">
-        <p class="venture-when">2025 &ndash; Present &middot; Founder</p>
-        <h3>MorphTwin</h3>
-        <p class="venture-tag">Multi-modal AI traffic intelligence platform</p>
-        <div class="venture-stat"><b>87.3%</b><span>VLM accuracy on Singapore traffic scenes (GPT-4o: 62%)</span></div>
-        <p class="venture-note">Fuses 9 LTA DataMall real-time API streams. SaaS at S$50/camera/month, targeting the S$45M PolCam expansion.</p>
-      </article>
-      <article class="venture reveal">
-        <p class="venture-when">2024 &ndash; 2025 &middot; Sole founder</p>
-        <h3>SmartFlow</h3>
-        <p class="venture-tag">Vehicle trajectory extraction system</p>
-        <div class="venture-stat"><b>99.13%</b><span>MOTA with DeepSORT-OBB tracking</span></div>
-        <p class="venture-note">NTU GET Innovation Grant (S$5,000, completed). Field-tested at 5 Singapore locations under rain, night and glare.</p>
-      </article>
-      <article class="venture reveal">
-        <p class="venture-when">2023 &ndash; 2024 &middot; Co-founder</p>
-        <h3>TrafficSense</h3>
-        <p class="venture-tag">Hong Kong traffic AI venture</p>
-        <div class="venture-stat"><b>HK$100K</b><span>seed funding from HKSTP</span></div>
-        <p class="venture-note">AI-powered traffic monitoring for Hong Kong's urban environment; core detection and tracking algorithms.</p>
-      </article>
-      <article class="venture reveal">
-        <p class="venture-when">2023 &ndash; Present &middot; Project lead</p>
-        <h3>EdgeAI-LLM</h3>
-        <p class="venture-tag">LLM deployment for education</p>
-        <div class="venture-stat"><b>8</b><span>tertiary institutions in the Greater Bay Area</span></div>
-        <p class="venture-note">QLoRA &amp; PEFT for efficient edge AIPC deployment. Targeting the Cyberport Creative Micro Fund.</p>
-      </article>
-    </div>
+    <p class="more"><a href="{{ '/cv/' | relative_url }}">Full CV and honours</a></p>
   </div>
 </section>
-
-<!-- Education -->
-<section class="band">
-  <div class="band-inner">
-    <div class="headline reveal">
-      <h2>Education.</h2>
-    </div>
-    <div class="journey">
-      <div class="journey-row reveal">
-        <div class="journey-when">2025 &ndash; Present</div>
-        <div>
-          <h3>Ph.D., Civil &amp; Environmental Engineering</h3>
-          <p class="journey-where">Nanyang Technological University, Singapore</p>
-          <p class="journey-note">AI-Powered Traffic Intelligence &middot; Supervisor: Prof. Zhu Feng</p>
-        </div>
-      </div>
-      <div class="journey-row reveal">
-        <div class="journey-when">2022 &ndash; 2025</div>
-        <div>
-          <h3>M.Eng., Control Science and Engineering</h3>
-          <p class="journey-where">Guangdong University of Technology</p>
-          <p class="journey-note">WAM 88.3/100 (Top 2%) &middot; National Scholarship recipient (twice)</p>
-        </div>
-      </div>
-      <div class="journey-row reveal">
-        <div class="journey-when">2018 &ndash; 2022</div>
-        <div>
-          <h3>B.Eng., Data Science and Big Data Technology</h3>
-          <p class="journey-where">Guangdong University of Technology</p>
-          <p class="journey-note">WAM 83.19/100 &middot; Outstanding Undergraduate Thesis Award</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Recognition -->
-<section class="band band-dark" id="recognition">
-  <div class="band-inner">
-    <div class="headline reveal">
-      <h2>Recognition.</h2>
-    </div>
-    <div class="honors">
-      <div class="honor is-new reveal">
-        <div>
-          <h3><span class="grad">Chua Thian Poh Pinnacle Prize</span> &mdash; Finalist</h3>
-          <p>NTU Entrepreneurship Academy &middot; Feb &ndash; Oct 2026</p>
-        </div>
-        <span class="honor-year">2026</span>
-      </div>
-      <div class="honor reveal">
-        <div>
-          <h3>APICTA Awards (twice)</h3>
-          <p>Merit 2023 (China Rep) &amp; NTU Rep at APICTA 2024 Brunei</p>
-        </div>
-        <span class="honor-year">2023 &middot; 2024</span>
-      </div>
-      <div class="honor reveal">
-        <div>
-          <h3>National Scholarship (twice)</h3>
-          <p>Top 0.2% nationally, Ministry of Education</p>
-        </div>
-        <span class="honor-year">2023 &middot; 2024</span>
-      </div>
-      <div class="honor reveal">
-        <div>
-          <h3>Challenge Cup Grand Prize</h3>
-          <p>Guangdong Province, China's premier innovation competition</p>
-        </div>
-        <span class="honor-year">2023</span>
-      </div>
-      <div class="honor reveal">
-        <div>
-          <h3>International Competition 2nd Prize</h3>
-          <p>Intelligent Simulation of Transport Infrastructure</p>
-        </div>
-        <span class="honor-year">2024</span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Closing -->
-<section class="closing reveal">
-  <h2>Let's work together.</h2>
-  <p>Interested in traffic intelligence, computer vision or AI-powered transportation? I'm always open to new collaborations.</p>
-  <div class="hero-actions">
-    <a class="btn-pill" href="mailto:{{ site.author.email }}">Email me</a>
-    <a class="link-more" href="{{ base_path }}/ngt-team/">Meet the NGT Team</a>
-  </div>
-</section>
-
-<script>
-(function () {
-  var pending = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
-  var ticking = false;
-
-  // Reveal everything whose top edge is above the trigger line, including
-  // items the reader scrolled or jumped past, so nothing stays hidden.
-  function update(limit) {
-    pending = pending.filter(function (el) {
-      if (el.getBoundingClientRect().top < limit) { el.classList.add('is-in'); return false; }
-      return true;
-    });
-    if (!pending.length) window.removeEventListener('scroll', onScroll);
-  }
-  function onScroll() {
-    if (ticking) return;
-    ticking = true;
-    window.requestAnimationFrame(function () { update(window.innerHeight * 0.92); ticking = false; });
-  }
-
-  update(window.innerHeight);          // on-screen content never animates
-  document.documentElement.classList.add('js-reveal');
-  window.addEventListener('scroll', onScroll, { passive: true });
-  window.addEventListener('resize', onScroll);
-})();
-</script>
+</div>
