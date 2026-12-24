@@ -3,6 +3,7 @@
   by: "NTU Entrepreneurship Academy"
 - year: "2024"
   what: "Second Prize, International Competition for Intelligent Simulation of Transport Infrastructure"
+  team: true
 - year: "2023, 2024"
   what: "National Scholarship for Master's Degree Students"
   by: "Ministry of Education, China"
@@ -11,10 +12,17 @@
   by: "Guangdong University of Technology"
 - year: "2023"
   what: "Merit, Asia Pacific ICT Alliance Awards (APICTA)"
+  team: true
 - year: "2023"
   what: "Grand Prize, 17th Challenge Cup, Guangdong Province"
+  team: true
+- year: "2023"
+  what: "Second Prize, 1st Yat-sen Cup Innovation Competition"
+  by: "Sun Yat-sen University"
+  team: true
 - year: "2023"
   what: "Bronze Award, 9th Internet+ Innovation and Entrepreneurship Competition, Guangdong Province"
+  team: true
 - year: "2022"
   what: "Outstanding Undergraduate Thesis"
   by: "Guangdong University of Technology"

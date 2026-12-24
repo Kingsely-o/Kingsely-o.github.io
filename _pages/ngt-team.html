@@ -1,33 +1,97 @@
 ---
-layout: inner
+layout: base
 title: "NGT Team"
 permalink: /ngt-team/
 description: "Next Generation Transportation (NGT), a student research team working on traffic video, road safety and transport data."
-lead: "Next Generation Transportation (次世代交通团队) is a research team I founded. We work on traffic video, road safety and transport data."
 ---
-<figure class="wide"><img src="{{ '/images/2026/ngt-team.jpg' | relative_url }}" width="1600" height="1066" alt="Team members on stage in front of a screen showing the team name in Chinese"><figcaption>The team's second general meeting.</figcaption></figure>
+{%- assign img = "/images/2026/" | relative_url -%}
+<header class="wrap team-top">
+  <img class="team-logo" src="{{ img }}ngt-logo.svg" width="1710" height="1701" alt="NGT team logo">
+  <h1>Next Generation Transportation <span lang="zh-Hans">次世代交通团队</span></h1>
+  <p>A student research team I founded at Guangdong University of Technology. We work on traffic video, road safety and transport data.</p>
+</header>
+<figure class="team-hero">
+  <img src="{{ img }}team-meeting-2.jpg" srcset="{{ img }}team-meeting-2-small.jpg 1200w, {{ img }}team-meeting-2.jpg 2400w" sizes="100vw" width="2400" height="1129" alt="About thirty team members on stage making the same hand sign, in front of a screen with the team name">
+  <figcaption class="wrap">Second general meeting, 25 November 2023.</figcaption>
+</figure>
+
+<div class="wrap">
 <section class="block">
   <h2>What we work on</h2>
-  <div class="rows">
-    <div class="row"><span class="when">Traffic video</span><div><p>Detecting and tracking cars, cyclists and pedestrians in drone and roadside video, and turning them into trajectories.</p></div></div>
-    <div class="row"><span class="when">Road safety</span><div><p>Interactions between turning vehicles and cyclists at intersections, and the risk of collision.</p></div></div>
-    <div class="row"><span class="when">AI on small devices</span><div><p>Compressing vision and language models so that they run on edge hardware.</p></div></div>
+  <div>
+    <div class="themes">
+      <div><h3>Traffic video</h3><p>Detecting and tracking cars, cyclists and pedestrians in drone and roadside video, and turning them into trajectories.</p></div>
+      <div><h3>Road safety</h3><p>Interactions between turning vehicles and cyclists at intersections, and the risk of collision.</p></div>
+      <div><h3>AI on small devices</h3><p>Compressing vision and language models so that they run on edge hardware.</p></div>
+    </div>
+    <div class="strip">
+      <figure style="--r:1.5"><img src="{{ img }}team-field-test.jpg" width="1200" height="800" loading="lazy" alt="A drone hovering above a small test car with a sensor on its roof"><figcaption>Field test with a drone and a test car.</figcaption></figure>
+      <figure style="--r:1.5"><img src="{{ img }}team-simulator.jpg" width="1200" height="800" loading="lazy" alt="A person at the wheel of a driving simulator rig"><figcaption>Trying the driving simulator.</figcaption></figure>
+      <figure style="--r:1.5"><img src="{{ img }}team-demo.jpg" width="1200" height="800" loading="lazy" alt="A team member operating a drone controller while visitors watch"><figcaption>Showing the drone system to visitors.</figcaption></figure>
+    </div>
   </div>
 </section>
+
+<section class="block year">
+  <h2>2022</h2>
+  <div>
+    <div class="strip">
+      <figure style="--r:1.9"><img src="{{ img }}team-talk.jpg" width="1600" height="842" loading="lazy" alt="A speaker at a lectern beside a large screen introducing the team"><figcaption><b>September</b> Introducing the team to new automation students at Guangdong University of Technology.</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="block year">
+  <h2>2023</h2>
+  <div>
+    <div class="strip">
+      <figure style="--r:1.777"><img src="{{ img }}team-lab.jpg" width="1400" height="788" loading="lazy" alt="A team member at a desk with three screens showing aerial views of road intersections"><figcaption><b>March</b> Checking vehicle detection on drone images of an intersection.</figcaption></figure>
+      <figure style="--r:1.777"><img src="{{ img }}team-pitch.jpg" width="1400" height="788" loading="lazy" alt="A speaker at a lectern in a full lecture hall, with the team logo on the screen"><figcaption><b>March</b> Pitching the team at a university entrepreneurship contest.</figcaption></figure>
+    </div>
+    <div class="strip">
+      <figure style="--r:1.5"><img src="{{ img }}team-drone-portrait.jpg" width="1400" height="933" loading="lazy" alt="Five team members looking up at the camera, one of them holding the drone controller"><figcaption><b>April</b> A group portrait taken by the drone.</figcaption></figure>
+      <figure style="--r:1.5"><img src="{{ img }}team-drones.jpg" width="1400" height="933" loading="lazy" alt="Two drones, a controller and equipment cases on a table"><figcaption><b>April</b> Getting the drones ready.</figcaption></figure>
+    </div>
+    <div class="strip">
+      <figure style="--r:1.5"><img src="{{ img }}team-yatsen.jpg" width="1200" height="800" loading="lazy" alt="Two people on stage holding a second prize cheque"><figcaption><b>May</b> Second prize, Yat-sen Cup innovation competition, Sun Yat-sen University.</figcaption></figure>
+      <figure style="--r:2.003"><img src="{{ img }}team-meeting-1.jpg" width="1600" height="799" loading="lazy" alt="Team members standing behind a meeting table with their thumbs up"><figcaption><b>First general meeting</b></figcaption></figure>
+    </div>
+    <div class="strip">
+      <figure style="--r:2.1"><img src="{{ img }}team-ceremony.jpg" width="1600" height="762" loading="lazy" alt="Award winners standing in a row on stage"><figcaption><b>October</b> Award ceremony of the Guangzhou University Town entrepreneurship programme.</figcaption></figure>
+      <figure style="--r:1.333"><img src="{{ img }}team-ibcol.jpg" width="1400" height="1050" loading="lazy" alt="Four people around a table with a laptop showing the logos of the team and its partners"><figcaption><b>November</b> International Blockchain Olympiad final, Amsterdam, with Lingnan University.</figcaption></figure>
+    </div>
+    <div class="strip">
+      <figure style="--r:2.41"><img src="{{ img }}team-apicta.jpg" width="1800" height="747" loading="lazy" alt="Award winners and presenters on stage at the APICTA Awards"><figcaption><b>December</b> Merit award, Asia Pacific ICT Alliance Awards (APICTA), Hong Kong.</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="block year">
+  <h2>2024</h2>
+  <div>
+    <div class="strip">
+      <figure style="--r:1.6"><img src="{{ img }}team-awards.jpg" width="1400" height="875" loading="lazy" alt="Shelves with certificates, a trophy and the Yat-sen Cup second prize board"><figcaption><b>August</b> The awards shelf.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
 <section class="block">
-  <h2>Advisors and collaborators</h2>
+  <h2>Awards</h2>
   <div class="rows">
-    <div class="row"><span class="when">NTU</span><div><p>Prof. Feng Zhu</p></div></div>
-    <div class="row"><span class="when">GDUT</span><div><p>Prof. Weiliang Zeng, Prof. Rong Yu, Prof. Yong Yuan</p></div></div>
+    {%- for h in site.data.honours %}{% if h.team %}
+    <div class="row"><span class="when">{{ h.year }}</span><p>{{ h.what }}</p></div>
+    {%- endif %}{% endfor %}
   </div>
 </section>
+
 <section class="block">
-  <h2>In pictures</h2>
-  <div class="photos">
-    <figure><img src="{{ '/images/2026/demo-day.jpg' | relative_url }}" width="1400" height="933" loading="lazy" alt="A team member operating a drone controller while visitors watch"><figcaption>Demonstrating the drone system to visitors.</figcaption></figure>
-    <figure><img src="{{ '/images/2026/uav-field-test.jpg' | relative_url }}" width="900" height="696" loading="lazy" alt="A drone hovering above a small test car"><figcaption>Field test with a drone and a test car.</figcaption></figure>
-    <figure><img src="{{ '/images/2026/apicta-stage.jpg' | relative_url }}" width="1400" height="788" loading="lazy" alt="Award winners on stage at the APICTA Awards"><figcaption>APICTA Awards, December 2023.</figcaption></figure>
-    <figure><img src="{{ '/images/2026/award-ceremony.jpg' | relative_url }}" width="1400" height="934" loading="lazy" alt="Group photo of participants in a lecture hall"><figcaption>Award ceremony.</figcaption></figure>
+  <h2>People</h2>
+  <div class="rows">
+    <div class="row"><span class="when">Founder</span><p>Jiajun Ou, PhD student, NTU Singapore</p></div>
+    <div class="row"><span class="when">Advisors and collaborators</span><p>Prof. Feng Zhu, NTU Singapore<br>Prof. Weiliang Zeng, Prof. Rong Yu and Prof. Yong Yuan, Guangdong University of Technology</p></div>
   </div>
 </section>
-<p class="links"><a href="mailto:{{ site.author.email }}">Email the team</a></p>
+
+<section class="block">
+  <h2>Contact</h2>
+  <p class="team-contact">We welcome students and research partners. <a href="mailto:{{ site.author.email }}">Email the team</a></p>
+</section>
+</div>
